@@ -1,37 +1,43 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
-<title>Así me posiciono.</title>
-<style>
-:root{color-scheme:light;--ink:#121212;--gris:#5f5f5f;--azul:#326891;--linea:#d9d9d9}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:#fff;color:var(--ink);font:18px/1.55 Georgia,Gelasio,"Times New Roman",serif}
-.w{max-width:1120px;margin:auto;padding:0 max(16px,4vw)}
-small,.s{font:14px/1.45 Arial,"Liberation Sans",sans-serif;color:var(--gris)}
-header{text-align:center;padding:30px 0 0}
-header h1{font-size:clamp(36px,7vw,68px);line-height:1.05;margin:0 0 10px;text-wrap:balance}
-header p{margin:0 auto 20px;max-width:46ch}
-.r{border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);padding:8px 0;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-p{margin:0 0 14px;max-width:62ch}a{color:var(--azul)}
-header .n{max-width:none;margin:16px 0 0;padding:12px 16px;background:#f5f5f2;text-align:left;font-size:17px}
-/* TEMA */
-.tema{display:grid;grid-template-columns:5fr 6fr;gap:44px;align-items:center;padding:36px 0;border-bottom:1px solid var(--linea)}
-.tema svg{display:block;width:100%;height:auto;border:1px solid var(--linea)}
-.tema h2{font-size:clamp(28px,4vw,42px);line-height:1.1;margin:4px 0 12px;text-wrap:balance}.tema h2 a{color:inherit;text-decoration:none}.tema h2 a:hover{color:var(--azul)}
-.b{display:inline-block;min-height:48px;padding:13px 22px;background:var(--azul);color:#fff;font:700 16px/22px Arial,"Liberation Sans",sans-serif;text-decoration:none;margin:4px 18px 8px 0}.b:hover{background:#254f70}
-.l{display:inline-block;padding:13px 0;font:16px/22px Arial,"Liberation Sans",sans-serif}
-.p{padding:32px 0 40px}.p h2{font-size:26px;margin:0 0 16px}
-ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
-li{border-top:3px solid var(--azul);padding-top:8px;line-height:1.35;font-size:16px}li b{display:block;font-size:18px;margin-bottom:3px}
+<title>Así me posiciono.</title><style>:root{color-scheme:light;--ink:#121212;--gris:#5f5f5f;--azul:#326891;--linea:#d9d9d9;--g:max(20px,5vw)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:19px/1.55 Georgia,Gelasio,"Times New Roman",serif}
+p,h1,h2,h3,ul,ol,figure{margin:0;padding:0}a{color:var(--azul)}img,svg{display:block}
+.s{font:14px/1.5 Arial,"Liberation Sans",sans-serif;color:var(--gris)}
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);min-height:min(100svh,860px)}
+.izq{display:flex;flex-direction:column;padding:24px var(--g) 32px}
+nav{display:flex;gap:24px;flex-wrap:wrap}nav a{font:15px/28px Arial,"Liberation Sans",sans-serif;color:var(--ink);text-decoration:none}nav a:hover{color:var(--azul);text-decoration:underline}
+.tit{margin:auto 0;padding:48px 0}
+h1{font-size:clamp(54px,8.6vw,128px);line-height:.95;letter-spacing:-.025em;margin-bottom:28px}
+.tit p{font-size:clamp(20px,1.8vw,25px);line-height:1.4;max-width:30ch;margin-bottom:30px}
+.b{display:inline-block;padding:14px 24px;background:var(--azul);color:#fff;font:700 16px/22px Arial,"Liberation Sans",sans-serif;text-decoration:none}.b:hover{background:#254f70}
+.der{position:relative;min-height:340px}.der img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.sec{padding:clamp(56px,8vw,112px) var(--g);max-width:1440px;margin:auto}
+.idea p{font-size:clamp(26px,3.3vw,46px);line-height:1.22;max-width:27em;text-wrap:pretty}
+h2{font-size:clamp(32px,4vw,52px);line-height:1.05;margin-bottom:36px}
+.clase{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,80px);padding:40px 0;border-top:2px solid var(--ink)}
+.clase .im{display:block}.im svg,.im img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 12%}
+h3{font-size:clamp(28px,3vw,42px);line-height:1.1;margin:6px 0 14px;text-wrap:balance}h3 a{color:inherit;text-decoration:none}h3 a:hover{color:var(--azul)}
+.im svg{aspect-ratio:15/16}.clase p{max-width:54ch;margin-bottom:22px}
+.ses{list-style:none;margin-bottom:26px}.ses li{border-top:1px solid var(--linea)}.ses li:last-child{border-bottom:1px solid var(--linea)}
+.ses a,.ses .no{display:grid;grid-template-columns:88px 1fr auto;gap:14px;align-items:baseline;padding:13px 0;color:var(--ink);text-decoration:none}.ses a:hover b{color:var(--azul);text-decoration:underline}
+.l{display:inline-block;padding:14px 0;margin-left:22px;font:16px/22px Arial,"Liberation Sans",sans-serif}
+.tres{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}.tres b{display:block;font-size:26px;line-height:1.2;margin-bottom:8px}.tres li{border-top:3px solid var(--azul);padding-top:14px}
+.gr{background:#f5f5f2}.sob{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,80px)}.sob h2{margin:0}.sob p{max-width:56ch;margin-bottom:14px}
+footer{padding:22px var(--g) 34px;max-width:1440px;margin:auto}
 a:focus-visible{outline:3px solid var(--azul);outline-offset:3px}
-footer{border-top:1px solid var(--linea);padding:14px 0 30px}
-@media(max-width:820px){.tema{grid-template-columns:minmax(0,1fr);gap:22px;padding:26px 0}.tema>a{max-width:440px}ol{grid-template-columns:repeat(2,1fr)}}
-</style></head><body><div class="w">
-<header><h1>Así me posiciono.</h1><p>Materiales de español para mirar con atención, entender y formar una opinión propia.</p>
-<div class="r"><small>Español para el instituto</small><small>Prototipo</small></div>
-<p class="n"><strong>Esta página es un prototipo.</strong> Forma parte de un trabajo de investigación en didáctica del español que está en preparación. Aquí no se recogen respuestas.</p></header>
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.tit{padding:44px 0 12px}.der{min-height:0;aspect-ratio:1}.clase,.sob,.tres{grid-template-columns:minmax(0,1fr)}.ses a,.ses .no{grid-template-columns:1fr auto;gap:2px 12px}.ses a b,.ses .no b{grid-column:1/-1;grid-row:2}.l{margin-left:0;display:block}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}.ses .no b{color:var(--gris);font-weight:400}</style></head><body>
+<header class="hero"><div class="izq"><nav aria-label="Secciones"><a href="#idea">La idea</a><a href="#clases">Las clases</a><a href="#proyecto">El proyecto</a></nav>
+<div class="tit"><h1>Así me posiciono.</h1><p>Un proyecto para la clase de español: mirar con atención, entender y formar una opinión propia.</p><a class="b" href="#clases">Ver las clases</a></div>
+<p class="s">Prototipo · Parte de un trabajo de investigación en preparación</p></div>
+<div class="der"><img src="portada.jpg" width="1020" height="1275" alt="Un semáforo y edificios de la Gran Vía de Madrid bajo un cielo azul."></div></header>
 <main>
-<!-- TEMA: für ein neues Thema diesen Abschnitt kopieren und Bild, Titel, Text und Links ändern -->
-<section class="tema"><a href="https://sagbares-studio.github.io/leer-un-meme/" aria-label="Abrir el tema: ¿De qué se ríe este meme?"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 640" role="img" aria-label="Meme: una persona con una caja de mudanza está delante de una puerta llena de cajas de llaves. Arriba pone: Yo: busco piso para toda la vida. Abajo pone: El piso: mínimo dos noches, máximo siete." font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+<section class="sec idea" id="idea"><p>Ante una imagen es fácil decir qué se ve y qué impresión da. Aquí damos un paso más: tú decides qué opinas y explicas por qué.</p></section>
+<section class="sec" id="clases" style="padding-top:0"><h2>Las clases</h2>
+<!-- CLASE: para añadir un tema, copiar un bloque <article> -->
+<article class="clase"><a class="im" href="https://sagbares-studio.github.io/leer-un-meme/" tabindex="-1" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 640" role="img" aria-label="Meme: una persona con una caja de mudanza está delante de una puerta llena de cajas de llaves. Arriba pone: Yo: busco piso para toda la vida. Abajo pone: El piso: mínimo dos noches, máximo siete." font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
 <rect width="600" height="640" fill="#f2b84b"/>
 <rect y="92" width="600" height="456" fill="#e08a3c"/>
 <g fill="#c9742c"><rect x="24" y="130" width="70" height="20"/><rect x="110" y="190" width="70" height="20"/><rect x="20" y="300" width="60" height="20"/><rect x="520" y="140" width="64" height="20"/><rect x="536" y="270" width="50" height="20"/><rect x="524" y="400" width="60" height="20"/></g>
@@ -45,13 +51,8 @@ footer{border-top:1px solid var(--linea);padding:14px 0 30px}
 <rect x="142" y="396" width="112" height="82" fill="#c79a63"/><path d="M142 396h112v16h-112z" fill="#a97c47"/><path d="M188 396h18v82h-18z" fill="#e5c594"/><path d="M118 404q14 50 40 44" fill="none" stroke="#b93a50" stroke-width="22" stroke-linecap="round"/><circle cx="160" cy="448" r="12" fill="#c98a5e"/><path d="M232 396q-6 -34 8 -52q4 26 -2 52z" fill="#3f8f4f"/><path d="M226 396q-22 -14 -24 -36q22 10 28 36z" fill="#57a863"/></g>
 <rect width="600" height="92" fill="#fff"/><rect y="548" width="600" height="92" fill="#fff"/>
 <g fill="#121212" text-anchor="middle" font-weight="700"><text x="300" y="38" font-size="25">YO:</text><text x="300" y="72" font-size="29">BUSCO PISO PARA TODA LA VIDA</text><text x="300" y="586" font-size="25">EL PISO:</text><text x="300" y="620" font-size="29">MÍNIMO 2 NOCHES, MÁXIMO 7</text></g>
-</svg>
-</a>
-<div><span class="s">Turismo y vivienda</span><h2><a href="https://sagbares-studio.github.io/leer-un-meme/">¿De qué se ríe este meme?</a></h2>
-<p>Mira un meme sobre la vivienda, descubre qué postura defiende, compáralo con datos y decide tú si tiene razón.</p>
-<p class="s">Trabajas con la página y una hoja de papel. Con ayudas de vocabulario en alemán.</p>
-<a class="b" href="https://sagbares-studio.github.io/leer-un-meme/">Empezar</a><a class="l" href="https://sagbares-studio.github.io/leer-un-meme/hoja-de-trabajo.pdf">Hoja de trabajo (PDF)</a></div></section>
-<!-- FIN TEMA -->
-<section class="p"><h2>Así se trabaja: seis pasos</h2><ol>
-<li><b>Primera reacción</b>¿Qué piensas en el primer momento?</li><li><b>Describir</b>¿Qué ves y qué lees?</li><li><b>Interpretar</b>¿Qué postura hay detrás de la broma?</li><li><b>Contextualizar</b>¿Qué dicen los datos? ¿Qué falta?</li><li><b>Posicionarse</b>¿Qué opinas tú y por qué?</li><li><b>Mirar atrás</b>¿Ha cambiado tu opinión?</li></ol></section>
-</main><footer><small>Página alojada en GitHub Pages.</small></footer></div></body></html>
+</svg></a><div><span class="s">Turismo y vivienda</span><h3><a href="https://sagbares-studio.github.io/leer-un-meme/">¿De qué se ríe este meme?</a></h3><p>Mira un meme sobre la vivienda, descubre qué postura defiende, compáralo con datos y decide tú si tiene razón.</p><a class="b" href="https://sagbares-studio.github.io/leer-un-meme/">Empezar</a><a class="l" href="https://sagbares-studio.github.io/leer-un-meme/hoja-de-trabajo.pdf">Hoja de trabajo (PDF)</a></div></article>
+<article class="clase"><a class="im" href="quien-es-visible/index.html" tabindex="-1" aria-hidden="true"><img src="gran-via.jpg" width="900" height="900" alt=""></a><div><span class="s">Arte urbano y visibilidad</span><h3><a href="quien-es-visible/index.html">¿Quién es visible en la ciudad?</a></h3><p>Observa imágenes de las calles de Madrid y analiza quién comunica qué, dónde, cómo y para quién.</p><ul class="ses"><li><a href="quien-es-visible/index.html#paso-1"><span class="s">1.ª clase</span><b>¿Quién es visible en la ciudad?</b><span class="s">Pasos 1–3</span></a></li><li><span class="no"><span class="s">2.ª clase</span><b>¿Arte urbano o vandalismo?</b><span class="s">En preparación</span></span></li><li><span class="no"><span class="s">3.ª clase</span><b>Activistas urbanos en Madrid</b><span class="s">En preparación</span></span></li></ul><a class="b" href="quien-es-visible/index.html">Empezar</a><a class="l" href="quien-es-visible/hoja-de-trabajo.pdf">Hoja de trabajo (PDF)</a></div></article></section>
+<section class="sec" style="padding-top:0"><h2>Así se trabaja</h2><ol class="tres"><li><b>Primero, describir</b>¿Qué se ve y qué se lee? Todavía sin explicar nada.</li><li><b>Después, interpretar</b>¿Quién comunica qué y para quién? ¿Qué postura hay detrás?</li><li><b>Al final, posicionarse</b>¿Qué opinas tú y por qué razones?</li></ol></section>
+<div class="gr"><section class="sec sob" id="proyecto"><h2>El proyecto</h2><div><p><strong>Esta página es un prototipo.</strong> Forma parte de un trabajo de investigación en didáctica del español que está en preparación.</p><p>Aquí se lee y se mira. Se escribe en papel, en la hoja de trabajo de cada tema. La página no recoge respuestas.</p></div></section></div>
+</main><footer class="s">Fotos propias, Madrid, 2026. Meme de elaboración propia, 2026.</footer></body></html>
